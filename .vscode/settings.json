@@ -1,0 +1,14 @@
+{
+    // Python 인터프리터를 가상 환경 내의 것으로 지정
+    "python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+
+    // 저장 시 자동으로 black 포매터 적용
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "charliermarsh.ruff",
+
+    // 저장 시 자동으로 ruff 린터로 코드 수정
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit"
+    }
+}

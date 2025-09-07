@@ -1,0 +1,25 @@
+# pyproject.toml
+
+[tool.ruff]
+# ruff format과 동일한 라인 길이 설정 (black의 기본값)
+line-length = 88
+
+# 지원할 파이썬 버전 명시
+target-version = "py310"
+
+[tool.ruff.lint]
+# 활성화할 규칙 세트 선택.
+# E: pycodestyle 에러
+# F: Pyflakes (사용하지 않는 import 등)
+# I: isort (import 정렬)
+select = ["E", "F", "I"]
+
+# 무시할 규칙 지정.
+# E402: 모듈 레벨 import가 파일 상단에 위치하지 않음 (Jupyter Notebook에서 유용)
+# E501: 라인 길이가 너무 김 (포매터가 처리하므로 린트에서 무시)
+ignore = ["E402", "E501"]
+
+[tool.ruff.format]
+# black과 호환되는 포매팅 스타일을 사용하도록 설정
+quote-style = "double"
+indent-style = "space"
